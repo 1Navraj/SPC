@@ -1,0 +1,1 @@
+This program displays a menu of text operations for the user to choose from. It can count the characters in a word, join two strings, or copy a string. It can also compare two strings or reverse one. After each operation, the menu appears again until the user chooses to exit. It works as a small text-processing toolkit.

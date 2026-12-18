@@ -1,0 +1,1 @@
+This program asks the user to enter the sizes and values of two matrices. It checks whether their dimensions allow them to be multiplied. If they do, it calculates and displays the product matrix. If they don’t, it explains that multiplication isn’t possible with those sizes. It works as a matrix multiplication calculator.

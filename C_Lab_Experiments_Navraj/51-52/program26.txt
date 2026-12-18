@@ -1,0 +1,1 @@
+This program asks how many student records to store. For each student, it collects a roll number, name, and marks. After collecting the information, it displays the students’ details in a table. Each student’s information stays together in one record. It works as a basic student record list.

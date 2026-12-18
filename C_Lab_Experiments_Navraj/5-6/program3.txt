@@ -1,0 +1,5 @@
+This program uses named macros to store values such as PI and a maximum number.
+It calculates the square of a number and the area of a circle.
+The example values are set inside the program.
+When run, it prints each value and calculation result.
+It works like a small demonstration calculator.

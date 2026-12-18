@@ -1,0 +1,1 @@
+This program shows examples of variables declared in different ways. It calls one function repeatedly to show a value that resets each time. It calls another function to show a value that keeps its previous result. It also demonstrates a shared value and a counting variable. The output compares how the values behave while the program runs.

@@ -1,0 +1,1 @@
+This program asks the user to enter three numbers. It compares them and displays the largest one. It also converts example values between types such as characters, integers, and decimals. The output shows the converted values. It combines a useful number-finding task with examples of converting data.

@@ -1,0 +1,5 @@
+This program displays example values such as a roll number, percentage, grade, and constant.
+It also shows a value declared outside the main function.
+Inside a smaller code block, it creates another variable with the same name as one outside it.
+The output shows how the value changes depending on where it is displayed.
+It demonstrates how a program can hold and display different kinds of information.

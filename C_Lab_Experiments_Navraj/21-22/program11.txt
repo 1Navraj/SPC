@@ -1,0 +1,1 @@
+This program asks the user to enter a number, *n*. It adds all the natural numbers from 1 up to *n*. For example, if the user enters 5, it calculates 1 + 2 + 3 + 4 + 5. It displays the final sum. It works as a calculator for adding a sequence of counting numbers.

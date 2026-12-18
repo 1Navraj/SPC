@@ -1,0 +1,1 @@
+This program asks the user to enter two distances in feet and inches. It adds the feet values and the inches values separately. If the inches total is 12 or more, it converts each group of 12 inches into one foot. It displays the combined distance. It works as a calculator for adding measurements.

@@ -1,0 +1,1 @@
+This program offers three number-related tasks. It can calculate the factorial of a number and check whether a number is prime. It can also swap the values of two numbers entered by the user. The program displays the results of the selected tasks. It works as a small toolkit for common calculations.

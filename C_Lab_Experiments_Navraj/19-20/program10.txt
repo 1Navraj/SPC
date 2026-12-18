@@ -1,0 +1,1 @@
+This program asks the user to enter a mark from 0 to 100. It checks whether the mark is within the allowed range. It assigns a letter grade based on the mark. Then it displays a remark that matches the grade, such as “Excellent” or “Good.” It works as a basic marks-to-grade calculator.

@@ -1,0 +1,1 @@
+This program asks the user to enter a number. It separates the number into its digits and raises each digit to a power based on how many digits the number has. It adds those results together and compares the total with the original number. Then it reports whether the number is an Armstrong number. For example, 153 is one because 1³ + 5³ + 3³ equals 153.

@@ -1,0 +1,1 @@
+This program uses two sample numbers to show different kinds of operations. It displays arithmetic results, such as addition and multiplication. It also shows comparisons, logical results, and changes to values. The program includes bitwise operations, which work with the binary form of numbers. It acts as a demonstration of how C can calculate and compare values.

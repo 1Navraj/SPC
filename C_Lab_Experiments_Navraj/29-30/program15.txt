@@ -1,0 +1,1 @@
+This program lets the user check a letter or a number. For a letter, it reports whether it is a vowel or a consonant. For a number, it reports whether it is positive, negative, or zero. The user chooses which check to perform. The program displays the result.

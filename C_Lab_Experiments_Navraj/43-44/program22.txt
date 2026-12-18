@@ -1,0 +1,1 @@
+This program asks for students’ marks and calculates the total, average, highest mark, and lowest mark. It then asks the user to enter two 3×3 matrices. The program adds the numbers in matching positions. It displays the resulting matrix. It combines a marks summary with a matrix calculator.

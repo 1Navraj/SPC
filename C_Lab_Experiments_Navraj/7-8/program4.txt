@@ -1,0 +1,5 @@
+This program collects a student’s name, age, and marks in three subjects.
+It calculates the total marks and the average.
+It then displays the information in a neat, labelled format.
+The user enters the details while the program is running.
+It acts like a basic student information and marks summary.

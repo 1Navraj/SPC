@@ -1,0 +1,1 @@
+This program asks the user to enter the beginning and end of a number range. It checks each number in that range to see whether it is prime. A prime number has no divisors other than 1 and itself. The program displays all the prime numbers it finds. It works as a prime-number finder for a chosen range.

@@ -1,0 +1,1 @@
+This program prints numbers in a chosen arrangement across several lines. The numbers form a visual pattern when displayed on the screen. The program controls how many numbers appear on each line and where they appear. The user can see the completed design in the program window. It works as a text-based pattern generator.

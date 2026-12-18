@@ -1,0 +1,1 @@
+This program asks the user to enter the size and values of a matrix. It creates a new matrix by turning the original rows into columns. It displays the original matrix first. Then it displays the transposed matrix. It works as a simple tool for rearranging matrix values.

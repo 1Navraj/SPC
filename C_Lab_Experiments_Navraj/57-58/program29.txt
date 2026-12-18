@@ -1,0 +1,1 @@
+This program stores information for five employees. For each employee, it collects an ID, a name, and three monthly salaries. It calculates the total of those salaries for each employee. It displays the records and totals in a table. It works as a basic employee salary summary.

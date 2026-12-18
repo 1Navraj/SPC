@@ -1,0 +1,1 @@
+This program asks the user to enter a whole number. It counts how many digits the number contains. It also reverses the order of the digits. For example, it changes 482 into 284. The program displays both the digit count and the reversed number.

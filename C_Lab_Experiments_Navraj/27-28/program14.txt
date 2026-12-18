@@ -1,0 +1,1 @@
+This program asks the user how many Fibonacci numbers they want to see. It starts with the first numbers in the sequence. Each new number is calculated by adding the two numbers before it. The program displays the requested sequence in order. It works as a generator for this familiar number pattern.

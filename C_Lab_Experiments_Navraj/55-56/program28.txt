@@ -1,0 +1,1 @@
+This program asks the user to enter two complex numbers. Each number has a real part and an imaginary part. It adds the real parts together and the imaginary parts together. Then it displays the resulting complex number. It works as a calculator for adding complex numbers.

@@ -1,0 +1,1 @@
+This program displays how much memory common C data types use on the computer. It includes types such as `char`, `int`, `float`, and `double`. It also performs arithmetic with sample whole numbers and decimal numbers. The results appear on the screen when the program runs. It works as a small report about data types and calculations.

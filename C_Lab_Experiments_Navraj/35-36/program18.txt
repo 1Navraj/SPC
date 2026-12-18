@@ -1,0 +1,1 @@
+This program combines a few small number tasks. It can display Fibonacci numbers and calculate the sum of even numbers. It also shows examples of stopping or skipping steps in a repeated process. The results are printed on the screen. It works as a collection of loop-based exercises.

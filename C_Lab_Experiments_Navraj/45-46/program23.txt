@@ -1,0 +1,1 @@
+This program asks the user to enter a list of whole numbers. It checks whether any numbers appear more than once. For each repeated number, it counts how many times it occurs. It displays the repeated values and their counts. If there are no duplicates, it says so.

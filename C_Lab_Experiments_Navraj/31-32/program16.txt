@@ -1,0 +1,1 @@
+This program prints designs made from star characters. It can display shapes such as triangles or pyramids. The number and placement of stars change from line to line to form each design. The patterns appear in the program window. It works as a simple text-based design generator.

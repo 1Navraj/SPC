@@ -1,0 +1,1 @@
+This program asks the user to enter values needed for several mathematical formulas. It calculates examples involving velocity and distance. It also evaluates expressions that use square roots and powers. The answers are displayed on the screen. It works as a small calculator for the formulas in the practical.

@@ -1,0 +1,5 @@
+This program displays a greeting such as “Hello, C!” and a welcome message.
+It gives the program a title and explains its purpose using comments in the code.
+When run, it prints the messages one after another.
+The user does not need to provide any input.
+It is a small example of a program that introduces itself.
